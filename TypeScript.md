@@ -13,11 +13,11 @@ https://qiita.com/Takepepe/items/f1ba99a7ca7e66290f24
 ## Object key  
 https://qiita.com/tktcorporation/items/051bb03bb4d72930d8e9  
 
-`type State = {`
-  `response: any;`
-  `loginInput: {`
-    `password: string;`
-    `email: string;`
-    `[key: string]: any;`
+`type State = {`  
+  `response: any;`  
+  `loginInput: {`  
+    `password: string;`  
+    `email: string;`  
+    `[key: string]: any;`  
   `};`
 `};`
