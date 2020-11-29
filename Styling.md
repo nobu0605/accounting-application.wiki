@@ -1,5 +1,5 @@
 ## Reactの初期設定でheightが正しく設定されていない。  
-basic.cssを追加して、index.htmlから読み込ませた。  
+public/basic.cssを追加して、public/index.htmlから読み込ませた。  
 
 `html,`  
 `body,`  
