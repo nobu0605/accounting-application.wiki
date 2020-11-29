@@ -8,3 +8,11 @@ public/basic.cssを追加して、public/index.htmlから読み込ませた。
   `height: 100%;`  
   `min-height: 100vh;`  
 `}`
+
+***
+## Semantic UI
+After install, import the minified CSS file in your app's entry file:
+App.js
+import 'semantic-ui-css/semantic.min.css'
+https://react.semantic-ui.com/usage
+
