@@ -21,3 +21,8 @@ https://qiita.com/tktcorporation/items/051bb03bb4d72930d8e9
     `[key: string]: any;`  
   `};`
 `};`
+
+
+***
+## __REDUX_DEVTOOLS_EXTENSION_COMPOSE__ type
+https://stackoverflow.com/questions/52800877/has-anyone-came-across-this-error-in-ts-with-redux-dev-tools-property-redux
