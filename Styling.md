@@ -16,3 +16,12 @@ App.js
 `import 'semantic-ui-css/semantic.min.css'`  
 https://react.semantic-ui.com/usage
 
+***
+## Class name
+Outside  
+  
+wrapper  
+container  
+section  
+  
+Inside
