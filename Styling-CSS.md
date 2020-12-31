@@ -25,3 +25,8 @@ container
 section  
   
 Inside
+
+***
+## How to remove the arrow of the select box.  
+-webkit-appearance: none;  
+https://gray-code.com/html_css/change-design-for-pulldown-menu/
