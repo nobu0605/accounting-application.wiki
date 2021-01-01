@@ -17,3 +17,7 @@ https://www.oreilly.com/library/view/react-router-quick/9781789532555/233f59d9-5
 ***
 ## How to reset initial state  
 https://stackoverflow.com/a/43947937/10627728
+
+***
+## What's the difference between react-router and react-router-dom  
+https://qiita.com/koja1234/items/486f7396ed9c2568b235
