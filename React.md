@@ -21,3 +21,7 @@ https://stackoverflow.com/a/43947937/10627728
 ***
 ## What's the difference between react-router and react-router-dom  
 https://qiita.com/koja1234/items/486f7396ed9c2568b235
+
+***
+## How to reset history.location.state.  
+https://stackoverflow.com/a/51292516/10627728
