@@ -1,4 +1,5 @@
 I took notes of what I learned.
   
 React version 17.0.1  
-Typescript version 4.0.5
+Typescript version 4.0.5  
+CI/CD GitHub Actions
