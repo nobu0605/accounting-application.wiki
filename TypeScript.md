@@ -26,3 +26,8 @@ https://qiita.com/tktcorporation/items/051bb03bb4d72930d8e9
 ***
 ## __REDUX_DEVTOOLS_EXTENSION_COMPOSE__ type
 https://stackoverflow.com/questions/52800877/has-anyone-came-across-this-error-in-ts-with-redux-dev-tools-property-redux
+
+
+***
+## History type. 
+https://qiita.com/taneba/items/b50078e1ac9d1971d413
