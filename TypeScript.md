@@ -31,3 +31,8 @@ https://stackoverflow.com/questions/52800877/has-anyone-came-across-this-error-i
 ***
 ## History type. 
 https://qiita.com/taneba/items/b50078e1ac9d1971d413
+
+
+***
+## If you use injectIntl, you have to use WrappedComponentProps as a type.  
+https://python5.com/q/cqtvdmtn
