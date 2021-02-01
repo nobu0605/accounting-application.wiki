@@ -11,9 +11,11 @@ https://stackoverflow.com/questions/50054411/why-use-getderivedstatefromprops-wh
 
 ***
 ## How to reload the page with react-router.  
-`<BrowserRouter forceRefresh={true}>    <Link to="/dashboard">Dashboard</Link></BrowserRouter>`  
-https://www.oreilly.com/library/view/react-router-quick/9781789532555/233f59d9-5f18-4ea8-a7f9-cd9b27435025.xhtml
-
+1.`<BrowserRouter forceRefresh={true}>    <Link to="/dashboard">Dashboard</Link></BrowserRouter>`  
+https://www.oreilly.com/library/view/react-router-quick/9781789532555/233f59d9-5f18-4ea8-a7f9-cd9b27435025.xhtml　  
+  
+2.Use `this.props.history.push` twice.  
+https://github.com/ReactTraining/react-router/issues/1982#issuecomment-172040295
 ***
 ## How to reset initial state  
 https://stackoverflow.com/a/43947937/10627728
